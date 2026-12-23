@@ -127,7 +127,9 @@ header .me{font-weight:600;white-space:nowrap}
 footer{background:var(--pink);color:#fff;padding-block:clamp(56px,8vw,110px) 44px}
 footer h2{font-size:clamp(44px,8vw,104px);letter-spacing:-.05em;margin-bottom:28px}
 footer .btns{margin-top:26px}
-footer .mail{display:table;padding-block:5px;font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overflow-wrap:anywhere}
+.reach{display:flex;flex-wrap:wrap;gap:14px}
+.reach a{display:flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:22px;padding:18px 28px 18px 22px;font-size:21px;font-weight:500;text-decoration:none;transition:transform .2s ease}
+.reach a:hover{transform:translateY(-4px)}
 
 /* motion: light, and only where the browser and the visitor want it */
 @keyframes roll{to{transform:translateX(-50%)}}
@@ -154,6 +156,7 @@ footer .mail{display:table;padding-block:5px;font-size:clamp(18px,2.4vw,28px);te
  .path .d{margin-bottom:22px}
 }
 @media(max-width:620px){
+ .reach{gap:10px}.reach a{flex:1 1 140px;gap:10px;padding:16px;font-size:18px}
  header .opt{display:none}header nav{gap:18px}
  .half{grid-column:span 6}
  .small,.path,.edu{grid-template-columns:minmax(0,1fr)}

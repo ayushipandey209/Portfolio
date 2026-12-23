@@ -35,8 +35,8 @@ header .me{font-weight:600;white-space:nowrap}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(54px,9vw,124px);line-height:.92;letter-spacing:-.05em}
 .hero .lede{font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:25em;margin-block:24px 30px}
-.photo{width:min(100%,360px);margin-left:auto}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:10px}
+.photo{width:min(100%,320px);margin-left:auto}
+.photo img{width:100%;height:auto;border-radius:10px}
 .photo figcaption{margin-top:10px;font-size:15px;color:#6a5a42}
 
 /* numbers */

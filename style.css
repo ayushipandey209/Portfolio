@@ -37,7 +37,9 @@ header .me{font-weight:600;white-space:nowrap}
 .hero .lede{font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:25em;margin-block:24px 30px}
 .photo{width:min(100%,320px);margin-left:auto}
 .photo img{width:100%;height:auto;border-radius:10px}
-.photo figcaption{margin-top:10px;font-size:15px;color:#6a5a42}
+
+.hero .btn{background:var(--sky)}
+.hero .btn.dark{background:#cf2552;color:#fff}
 
 /* numbers */
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}

@@ -31,20 +31,16 @@ header nav a:hover{text-decoration:underline;text-underline-offset:.3em}
 header .me{font-weight:600;white-space:nowrap}
 
 /* hero */
-.hero{background:var(--peach);padding-block:clamp(22px,3vw,44px) clamp(48px,6vw,88px);overflow:hidden}
+.hero{background:var(--peach);padding-block:clamp(22px,3vw,44px) clamp(36px,4.5vw,64px)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(32px,5vw,72px);align-items:center}
 .hero h1{font-size:clamp(54px,9vw,124px);line-height:.92;letter-spacing:-.05em}
 .hero .lede{font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:25em;margin-block:24px 30px}
-.photo{position:relative;width:min(100%,340px);margin-inline:auto;padding:0 0 20px}
-.photo::before{content:"";position:absolute;inset:26px -26px -4px 26px;background:var(--pink);border-radius:36px;transform:rotate(4deg)}
-.photo img.p{position:relative;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border:10px solid #fff;border-radius:36px}
-.tag{position:absolute;display:flex;align-items:center;gap:10px;background:#fff;border-radius:18px;padding:10px 16px 10px 10px;font-size:15px;line-height:1.2;box-shadow:0 10px 24px #6b471f2e}
-.tag b{display:block;font-weight:600;font-size:17px}
-.tag img{width:40px;border-radius:10px}
-.tag.a{left:-52px;bottom:64px}.tag.b{right:-54px;top:58px;padding-left:16px}
+.photo{width:min(100%,360px);margin-left:auto}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:10px}
+.photo figcaption{margin-top:10px;font-size:15px;color:#6a5a42}
 
 /* numbers */
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:-34px;position:relative}
+.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
 .nums li{background:var(--ink);color:#fff;border-radius:24px;padding:22px 24px}
 .nums b{display:block;font-weight:500;font-size:clamp(30px,3.5vw,46px);letter-spacing:-.04em;line-height:1.1}
 .nums span{color:#c3c6cf;font-size:15px}
@@ -133,7 +129,6 @@ footer .mail{font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overfl
 
 /* motion: light, and only where the browser and the visitor want it */
 @keyframes roll{to{transform:translateX(-50%)}}
-@keyframes bob{50%{transform:translateY(-9px)}}
 @keyframes in{from{opacity:0;transform:translateY(22px)}}
 @keyframes rise{from{opacity:.0;transform:translateY(44px)}}
 @keyframes grow{from{transform:scaleX(0)}}
@@ -141,7 +136,6 @@ footer .mail{font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overfl
  .hero h1,.hero .lede,.hero .btns{animation:in .7s cubic-bezier(.2,.7,.2,1) backwards}
  .hero .lede{animation-delay:.1s}.hero .btns{animation-delay:.2s}
  .photo{animation:in .8s .1s cubic-bezier(.2,.7,.2,1) backwards}
- .tag{animation:bob 5s ease-in-out infinite}.tag.b{animation-delay:-2.5s}
  @supports(animation-timeline:view()){
   .card,.browser,.tiles li,.small li,.path li,.edu li{animation:rise linear backwards;animation-timeline:view();animation-range:entry 0% entry 45%}
   .bars i{animation:grow linear backwards;animation-timeline:view();animation-range:entry 0% cover 30%}
@@ -151,7 +145,7 @@ footer .mail{font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overfl
 
 @media(max-width:940px){
  .hero .wrap,.big,.web .grid,.fun{grid-template-columns:minmax(0,1fr)}
- .photo{order:-1;width:min(62vw,280px);margin-top:10px}
+ .photo{order:-1;width:min(56vw,260px);margin:6px 0 0}
  .nums{grid-template-columns:repeat(2,minmax(0,1fr))}
  .small,.path{grid-template-columns:repeat(2,minmax(0,1fr))}
  .phones{height:380px}
@@ -162,7 +156,6 @@ footer .mail{font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overfl
  .half{grid-column:span 6}
  .small,.path,.edu{grid-template-columns:minmax(0,1fr)}
  .nums{gap:10px}.nums li{padding:18px}
- .tag{font-size:14px}.tag.a{left:-34px;bottom:38px}.tag.b{right:-40px;top:34px}
  .tiles{gap:10px}.tiles li{padding:18px}.tiles b{font-size:18px}
  .phones{gap:12px;height:330px}
  .bars li{grid-template-columns:minmax(0,1fr);gap:4px}.bars i{width:calc(var(--n)*5%)}

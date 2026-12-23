@@ -38,6 +38,9 @@ header .me{font-weight:600;white-space:nowrap}
 .photo{width:min(100%,320px);margin-left:auto}
 .photo img{width:100%;height:auto;border-radius:10px}
 
+.hero .btn{background:var(--sky)}
+.hero .btn.dark{background:#cf2552;color:#fff}
+
 /* numbers */
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:18px}
 .nums li{background:var(--ink);color:#fff;border-radius:24px;padding:22px 24px}

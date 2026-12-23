@@ -127,7 +127,7 @@ header .me{font-weight:600;white-space:nowrap}
 footer{background:var(--pink);color:#fff;padding-block:clamp(56px,8vw,110px) 44px}
 footer h2{font-size:clamp(44px,8vw,104px);letter-spacing:-.05em;margin-bottom:28px}
 footer .btns{margin-top:26px}
-footer .mail{font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overflow-wrap:anywhere}
+footer .mail{display:table;padding-block:5px;font-size:clamp(18px,2.4vw,28px);text-underline-offset:.25em;overflow-wrap:anywhere}
 
 /* motion: light, and only where the browser and the visitor want it */
 @keyframes roll{to{transform:translateX(-50%)}}

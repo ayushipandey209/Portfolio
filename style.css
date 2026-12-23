@@ -27,7 +27,7 @@ header{background:var(--peach)}
 #projects,#path{scroll-margin-top:64px}
 header .wrap{display:flex;align-items:center;gap:26px;min-height:68px}
 header a{text-decoration:none;font-size:16px;padding-block:10px}
-header nav{display:flex;gap:26px;margin-left:auto}
+header nav{display:flex;gap:26px;margin-left:auto;white-space:nowrap}
 header nav a:hover{text-decoration:underline;text-underline-offset:.3em}
 header .me{font-weight:600;white-space:nowrap}
 
@@ -156,9 +156,10 @@ footer .btns{margin-top:26px}
  .phones{height:380px}
  .path .d{margin-bottom:22px}
 }
+@media(max-width:760px){header .opt{display:none}}
 @media(max-width:620px){
  .reach{gap:10px}.reach a{flex:1 1 140px;gap:10px;padding:16px;font-size:18px}
- header .opt{display:none}header nav{gap:18px}
+ header nav{gap:18px}
  .half{grid-column:span 6}
  .small,.path,.edu{grid-template-columns:minmax(0,1fr)}
  .nums{gap:10px}.nums li{padding:18px}
